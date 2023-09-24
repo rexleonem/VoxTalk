@@ -361,3 +361,7 @@ detekt {
     config = files("../detekt.yml")
     input = files("src/")
 }
+
+tasks.named("preBuild") {
+    dependsOn(rootProject.tasks.named("startApi"))
+}

@@ -85,3 +85,5 @@ freeline_project_description.json
 # python
 **/__pycache__/
 
+config.bat
+node_modules

@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+import utils.session
 import argparse
 import defusedxml.ElementTree as ET
 import spotbugsSummary
